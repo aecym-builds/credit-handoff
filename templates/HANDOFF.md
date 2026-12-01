@@ -1,0 +1,16 @@
+# Handoff — <project>
+
+## Done
+- ...
+
+## Next
+- ...
+
+## How to run
+...
+
+## Blockers
+- ...
+
+## Decisions
+- ...
