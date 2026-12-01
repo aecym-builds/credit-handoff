@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>credit-handoff — handoff skills that save spend too</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0e14; color: #e5e7eb; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
+  .badge { display: inline-block; font-size: 12px; padding: 3px 10px; border-radius: 20px; border: 1px solid #22c55e; color: #22c55e; margin-bottom: 18px; }
+  h1 { font-size: 42px; line-height: 1.15; margin-bottom: 14px; }
+  h1 span { color: #22c55e; }
+  .tagline { font-size: 19px; color: #9ca3af; margin-bottom: 28px; max-width: 640px; }
+  .tagline b { color: #e5e7eb; }
+  .cta { display: inline-block; background: #22c55e; color: #04140a; font-weight: 700; padding: 12px 22px; border-radius: 8px; text-decoration: none; margin-right: 12px; }
+  .cta.ghost { background: transparent; color: #e5e7eb; border: 1px solid #374151; }
+  h2 { font-size: 24px; margin: 56px 0 16px; }
+  p { color: #9ca3af; margin-bottom: 14px; }
+  p b { color: #e5e7eb; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 18px; }
+  .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 20px; }
+  .card h3 { font-size: 16px; margin-bottom: 8px; }
+  .card p { font-size: 14px; margin: 0; }
+  .flow { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 18px; }
+  .step { background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 14px 16px; font-size: 14px; flex: 1; min-width: 150px; }
+  .step b { color: #22c55e; display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+  .arrow { color: #22c55e; font-size: 20px; }
+  pre { background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 16px 18px; overflow-x: auto; font-size: 14px; margin: 14px 0; }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  pre code { color: #a7f3d0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #1f2937; }
+  th { color: #22c55e; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+  td { color: #9ca3af; }
+  td:first-child { color: #e5e7eb; }
+  footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid #1f2937; color: #6b7280; font-size: 13px; }
+  footer a { color: #22c55e; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="badge">AGENT SKILL · MIT LICENSE</div>
+  <h1>credit-<span>handoff</span></h1>
+  <p class="tagline">Handoff skills save <b>state</b>. This one saves <b>spend</b> too. When an AI agent's credits die mid-build, the next agent knows where the work stopped — and where the budget is.</p>
+  <a class="cta" href="https://github.com/aecym-builds/credit-handoff">View on GitHub</a>
+  <a class="cta ghost" href="#setup">Setup ↓</a>
+
+  <h2>What it can do</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🌙 Credits die at 2am</h3>
+      <p>Agent B pulls the repo at 9am, reads <code>HANDOFF.md</code> + <code>LEDGER.md</code>, and continues from the exact next step. Nothing re-explained, nothing rebuilt.</p>
+    </div>
+    <div class="card">
+      <h3>📉 Free tier runs out</h3>
+      <p>The ledger says <code>low</code>. The next agent continues on the free tier with budget left — instead of dying on the same wall.</p>
+    </div>
+    <div class="card">
+      <h3>🔀 Switch agents mid-project</h3>
+      <p>OpenCode → Codex → Antigravity, same repo, same trail. Any agent reads the same two files and picks up.</p>
+    </div>
+  </div>
+
+  <h2>How it works</h2>
+  <div class="flow">
+    <div class="step"><b>1 · Build</b>One milestone at a time</div>
+    <div class="arrow">→</div>
+    <div class="step"><b>2 · Push</b>Commit + push to GitHub</div>
+    <div class="arrow">→</div>
+    <div class="step"><b>3 · Record</b>Update HANDOFF.md + LEDGER.md</div>
+    <div class="arrow">→</div>
+    <div class="step"><b>4 · Resume</b>Next agent pulls and continues</div>
+  </div>
+  <p style="margin-top:16px;">The push after every milestone <b>is</b> the credit safety net — agents can't always see their own meter, so the trail stays fresh without any warning.</p>
+
+  <h2 id="setup">Setup</h2>
+  <p>One command, any Agent Skills-compatible tool:</p>
+  <pre><code>npx skills add aecym-builds/credit-handoff</code></pre>
+  <p>Or copy the skill folder by hand:</p>
+  <table>
+    <tr><th>Agent</th><th>Copy to</th></tr>
+    <tr><td>Claude Code</td><td>~/.claude/skills/</td></tr>
+    <tr><td>Codex</td><td>~/.agents/skills/</td></tr>
+    <tr><td>OpenCode</td><td>~/.config/opencode/skills/</td></tr>
+    <tr><td>Antigravity CLI</td><td>~/.gemini/antigravity-cli/skills/</td></tr>
+    <tr><td>Cursor</td><td>~/.agents/skills/</td></tr>
+  </table>
+
+  <h2>The ledger</h2>
+  <p>One row per milestone. Rough levels beat invented numbers — write <code>—</code> when unknown.</p>
+  <pre><code>| Date | Agent | Model | Tokens in | Tokens out | Credits left | Notes |
+| 2026-12-01 | OpenCode | free model | — | — | low | hit rate limit, switching agent |</code></pre>
+
+  <footer>
+    Built by <a href="https://github.com/aecym-builds">aecym-builds</a> · MIT License · The gap it fills: every other handoff skill tracks state — none track spend.
+  </footer>
+
+</div>
+</body>
+</html>
